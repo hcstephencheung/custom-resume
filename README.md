@@ -93,7 +93,16 @@ typst watch templates/two-column/resume.typ --font-path fonts --ignore-system-fo
   resume preview templates/personalized-three-column --data resume/<role>-<date>.resume.yaml
   ```
 
-Both are built to stay ATS-parseable: name first in reading order, plain-text
+- **red-white-blue**: the personalized-three-column layout in red, white and
+  blue, for Hong Kong: a white page under a blue and red stripe, blue name and
+  section titles over red rules, red dots on a grey experience timeline, and
+  companies highlighted in bold red.
+
+  ```sh
+  resume preview templates/red-white-blue --data resume/<role>-<date>.resume.yaml
+  ```
+
+All three are built to stay ATS-parseable: name first in reading order, plain-text
 contact labels, no icons, skill bars or images, tight letter-spacing, and
 ligatures, hyphenation and kerning off.
 
