@@ -93,10 +93,23 @@ typst watch templates/two-column/resume.typ --font-path fonts --ignore-system-fo
   resume preview templates/personalized-three-column --data resume/<role>-<date>.resume.yaml
   ```
 
-- **red-white-blue**: the personalized-three-column layout in red, white and
-  blue, for Hong Kong: a white page under a blue and red stripe, blue name and
-  section titles over red rules, red dots on a grey experience timeline, and
-  companies highlighted in bold red.
+- **red-white-blue**: single page in red, white and blue, for Hong Kong, with
+  blue leading and red as an accent only. A full-bleed split header holds the
+  name, headline and subheadline on royal blue and the contact details on red,
+  over the rail. Under the summary, two columns: the experience timeline (red
+  rings on a blue line) and personal projects, and a right rail with skills,
+  education and interests. The `personalized` note follows as a plain "Why I'm
+  a fit" section. Section titles are blue with a red bar on their left, and
+  companies mentioned in the summary or the points are set in bold blue. Red is
+  never used for text.
+
+  | Colour | Hex | Role |
+  | --- | --- | --- |
+  | Blue | `#3063ba` | Name block, section titles, timeline line, companies |
+  | Red | `#b63831` | Contact block, title bars, timeline rings |
+  | White | `#ffffff` | Page, text on the header |
+  | Near-black | `#252525` | Body text |
+  | Grey | `#5c5c5c` | Dates, labels, subheadings (`#999999` darkened for contrast) |
 
   ```sh
   resume preview templates/red-white-blue --data resume/<role>-<date>.resume.yaml
