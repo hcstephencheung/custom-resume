@@ -87,8 +87,6 @@ def context_from_master(master: MasterResume) -> dict[str, Any]:
                 "entries": [_experience_entry(e) for e in master.experience],
             }
         )
-    if master.interests:
-        sections.append({"title": "Interests", "text": master.interests})
     if master.projects:
         entries = [
             {
@@ -98,7 +96,10 @@ def context_from_master(master: MasterResume) -> dict[str, Any]:
             }
             for p in master.projects
         ]
-        sections.append({"title": "Projects", "entries": entries})
+        title = "Personal project" if len(entries) == 1 else "Personal projects"
+        sections.append({"title": title, "entries": entries})
+    if master.interests:
+        sections.append({"title": "Interests", "text": master.interests})
     if master.disclaimer:
         sections.append({"title": "Disclaimer", "text": master.disclaimer})
 
