@@ -2,12 +2,13 @@
 #   resume preview templates/red-white-blue
 # resume.typ also falls back to this file when compiled directly with Typst.
 #
-# Top section: name, headline, subheadline and `summary`.
-# Left column: `skills` and `education`.
-# Middle column: `experience` as a timeline, a bullet or so per role.
-# Right column: `contact` and `interests`.
-# Full-width row under the columns: `personalized` (shown as "Why I'm a fit"),
-# a paragraph or a list of points.
+# Header: name, headline and subheadline on blue; `contact` on red.
+# Under it: the `summary`, full width.
+# Main column: `experience` as a timeline, a bullet or so per role, then
+# `projects` (as "Personal project(s)").
+# Right rail: `skills`, `education` and `interests`.
+# Full-width section under the columns: `personalized` (shown as "Why I'm a
+# fit"), a paragraph or a list of points.
 # Any company from `experience` mentioned in the summary or the points is
 # highlighted.
 # Bottom margin: `disclaimer`, one line.
@@ -52,6 +53,13 @@ education:
     subheading: B.A.Sc. Computer Engineering
     dates: 2013 – 2017
 
+projects:
+  - name: Tidepool
+    url: github.com/janedoe/tidepool
+    href: https://github.com/janedoe/tidepool
+    bullets:
+      - A tide and swell forecast app for paddlers, built with Next.js and a Go API over public buoy data; 2k weekly users.
+
 personalized:
   - Cut storefront page load at Acme Corp by 40% by migrating to server components
   - Designed Initech's GraphQL gateway, federating 30 internal services at 2k requests per second
@@ -67,12 +75,14 @@ experience:
     dates: 2021 – Present
     bullets:
       - Cut median page load by 40% by migrating the storefront to server components and streaming SSR.
+      - Built distributed tracing across 12 services, then used it to find and fix a memory leak behind 30-second first loads.
   - heading: Initech
     subheading: Software Engineer
     location: Toronto, ON
     dates: 2017 – 2021
     bullets:
       - Designed a GraphQL gateway federating 30 internal services at 2k requests per second.
+      - Led the move from Jenkins to GitHub Actions, cutting CI time from 25 to 8 minutes.
   - heading: Globex
     subheading: Software Engineering Intern
     location: Toronto, ON
