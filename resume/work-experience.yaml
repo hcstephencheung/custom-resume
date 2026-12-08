@@ -37,10 +37,11 @@ experience:
         tags: [fullstack, ai, system-design, product]
       - id: findem-ai-harness
         text: >-
-          Built an AI coding harness in Slack, with scripts and skills specific
-          to Findem's codebase, that lets non-technical teammates make code
+          Built a native AI SDLC in Slack: an agentic swarm of an orchestrator,
+          two coding agents and a verifier, with scripts and skills specific to
+          Findem's codebase, that lets non-technical teammates make code
           contributions.
-        tags: [ai, agents, developer-tooling, slack, enablement]
+        tags: [ai, agents, agentic-swarm, orchestration, ai-sdlc, developer-tooling, slack, enablement]
       - id: findem-culture
         text: >-
           Led and established professional engineering team culture: recurring
