@@ -35,6 +35,12 @@ experience:
           built on new system definitions, and AI-summarized candidate profile
           search — owning system design, implementation, and rollout for each.
         tags: [fullstack, ai, system-design, product]
+      - id: findem-ai-harness
+        text: >-
+          Built an AI coding harness in Slack, with scripts and skills specific
+          to Findem's codebase, that lets non-technical teammates make code
+          contributions.
+        tags: [ai, agents, developer-tooling, slack, enablement]
       - id: findem-culture
         text: >-
           Led and established professional engineering team culture: recurring
